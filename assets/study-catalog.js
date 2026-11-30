@@ -2647,13 +2647,13 @@ window.LESSON_CATALOG = [
             lessons: [
               {
                 id: 'fisica-tecnica-sistemi',
-                title: 'Sistemi, confini e volumi di controllo',
+                title: 'Introduzione alla termodinamica e primi concetti: sistemi, confini e volumi di controllo',
                 url: 'reader.html?lezione=fisica-tecnica-sistemi',
                 kind: 'Teoria',
                 levels: [examLevel],
-                aliases: ['sistema aperto', 'sistemi aperti', 'sistema chiuso', 'sistemi chiusi', 'massa di controllo', 'bilancio di massa', 'portata massica'],
+                aliases: ['introduzione alla termodinamica', 'meccanica statistica', 'sistema aperto', 'sistemi aperti', 'sistema chiuso', 'sistemi chiusi', 'massa di controllo', 'bilancio di massa', 'portata massica'],
                 status: 'work-in-progress',
-                note: 'Prima lezione di Fisica tecnica. Impara a scegliere il confine prima di scrivere un bilancio.'
+                note: 'Introduzione alla termodinamica, sistemi e volumi di controllo.'
               }
             ]
           },
