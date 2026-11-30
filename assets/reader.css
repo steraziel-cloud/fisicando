@@ -615,3 +615,9 @@ html:has(.rm-reader-index-drawer[open]) { overflow:hidden; }
  }
  .rm-reader-main:has(.rm-reader-layout-drawer) { padding-bottom:calc(72px + env(safe-area-inset-bottom,0px)); }
 }
+
+body[data-reader-lesson="fisica-tecnica-sistemi"] .rm-reader-card > .rm-card-text {
+  max-width: 68ch;
+  margin-inline: 0 auto;
+  text-align: start;
+}
