@@ -621,3 +621,49 @@ body[data-reader-lesson="fisica-tecnica-sistemi"] .rm-reader-card > .rm-card-tex
   margin-inline: 0 auto;
   text-align: start;
 }
+
+body[data-reader-lesson="fisica-tecnica-sistemi"] .rm-reader-step p + p {
+  margin-top: .9em;
+}
+
+body[data-reader-lesson="fisica-tecnica-sistemi"] .rm-reader-card:has(> .rm-reference-scene) {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  grid-template-rows: auto 1fr;
+  gap: 8px 24px;
+  align-items: start;
+}
+
+body[data-reader-lesson="fisica-tecnica-sistemi"] .rm-reader-card:has(> .rm-reference-scene) > .rm-card-title {
+  grid-area: 1 / 1;
+  margin: 0;
+}
+
+body[data-reader-lesson="fisica-tecnica-sistemi"] .rm-reader-card:has(> .rm-reference-scene) > .rm-card-text {
+  grid-area: 2 / 1;
+}
+
+body[data-reader-lesson="fisica-tecnica-sistemi"] .rm-reader-card > .rm-reference-scene {
+  grid-area: 1 / 2 / 3;
+  min-width: 0;
+  margin: 0;
+  align-self: center;
+}
+
+body[data-reader-lesson="fisica-tecnica-sistemi"] .rm-reference-scene > .rm-train-illustration {
+  width: 100%;
+  height: auto;
+  max-height: 480px;
+  background: #fff;
+}
+
+@media (max-width: 900px) {
+  body[data-reader-lesson="fisica-tecnica-sistemi"] .rm-reader-card:has(> .rm-reference-scene) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+  }
+
+  body[data-reader-lesson="fisica-tecnica-sistemi"] .rm-reader-card > .rm-reference-scene {
+    grid-area: 3 / 1;
+  }
+}

@@ -78,20 +78,63 @@ window.READER_LESSONS['fisica-tecnica-sistemi'] = {
     },
     {
       id: 'scegliere-il-confine',
-      title: 'Scegliere il confine',
+      title: 'Sistemi termodinamici',
       cards: [
         {
-          title: 'Che cosa stai studiando?',
-          stepMode: 'replace',
+          title: 'Sistema, ambiente e confine',
           steps: [
             {
-              html: '<p>In un esercizio di Fisica tecnica, prima di scrivere un bilancio scegli che cosa includere nello studio. Il <strong>confine</strong> separa il sistema dall’ambiente. Può coincidere con una parete reale oppure attraversare una tubazione dove vuoi misurare una portata.</p>'
-            },
+              html: `
+                <p>Si chiama <strong>sistema termodinamico</strong> la quantità di materia o la regione di spazio che si sceglie di analizzare. Tutto ciò che è esterno al sistema costituisce l’<strong>ambiente</strong>. Il sistema e l’ambiente, considerati insieme, costituiscono l’<strong>universo termodinamico</strong>.</p>
+                <p>La superficie di separazione tra il sistema e l’ambiente si chiama <strong>confine</strong>. Può essere reale o immaginaria, fissa o mobile. La si sceglie in funzione di ciò che si vuole studiare. Una volta tracciata, permette di individuare gli scambi tra il sistema e l’ambiente.</p>
+              `
+            }
+          ]
+        },
+        {
+          title: 'Sistema chiuso e massa di controllo',
+          illustration: {
+            src: 'assets/images/reader/termodinamica-cilindro-pistone.webp',
+            alt: 'Sezione di un cilindro con valvole chiuse, pistone, biella e manovella. Il tratteggio delimita il gas e segue la faccia superiore del pistone.',
+            width: 900,
+            height: 1350
+          },
+          steps: [
             {
-              html: '<p><strong>Sistema chiuso.</strong> Segui una quantità di materia ben definita. Nessuna massa attraversa il confine, ma l’energia può attraversarlo come calore o lavoro. Pensa al gas in un cilindro sigillato con pistone mobile. Il confine si sposta con il pistone e il gas può compiere lavoro.</p>'
-            },
+              html: `
+                <p>In base alla possibilità che la materia attraversi il confine, si distinguono due tipi di sistema termodinamico: <strong>chiuso</strong> e <strong>aperto</strong>.</p>
+                <p>Un <strong>sistema chiuso</strong> contiene sempre la stessa materia e può scambiare soltanto energia con l’ambiente. La quantità di materia che si segue nel corso dell’analisi prende il nome di <strong>massa di controllo</strong>.</p>
+                <p>Un esempio è il gas contenuto in un cilindro con pistone mobile e valvole chiuse. Il confine del gas coincide con superfici reali. La parte a contatto con il pistone si sposta insieme a esso. Il gas può quindi comprimersi o espandersi, variando il proprio volume e scambiando energia con l’ambiente, mentre la sua massa resta costante.</p>
+                <p>Un <strong>sistema isolato</strong> è un caso particolare di sistema chiuso in cui anche gli scambi di energia con l’ambiente sono nulli. L’<strong>universo termodinamico</strong>, considerato nel suo insieme, è un sistema isolato. Ogni scambio tra il sistema e l’ambiente avviene infatti al suo interno.</p>
+              `
+            }
+          ]
+        },
+        {
+          title: 'Sistema aperto e volume di controllo',
+          steps: [
             {
-              html: '<p><strong>Volume di controllo.</strong> Scegli una regione e osserva che cosa attraversa la sua superficie. Per studiare una turbina, puoi tagliare idealmente i condotti all’ingresso e all’uscita. Il fluido attraversa quelle sezioni e la turbina può erogare lavoro attraverso l’albero.</p>'
+              html: `
+                <p>Un <strong>sistema aperto</strong> ammette sia il passaggio di materia attraverso il confine sia lo scambio di energia con l’ambiente. Se consideriamo la regione interna dello stesso cilindro con pistone, l’apertura delle valvole permette al fluido di entrare durante l’aspirazione e di uscire durante lo scarico. Nel bilancio energetico occorre allora tener conto anche dell’energia trasportata dalla materia che attraversa il confine.</p>
+                <p>Per analizzare un sistema aperto si sceglie una regione di spazio, detta <strong>volume di controllo</strong>, il cui confine prende il nome di <strong>superficie di controllo</strong>. Con la massa di controllo si segue la stessa materia anche quando il confine si sposta. Con il volume di controllo si osserva la regione scelta, mentre la materia può attraversarne la superficie.</p>
+              `
+            }
+          ]
+        },
+        {
+          title: 'Un motore come volume di controllo',
+          illustration: {
+            src: 'assets/images/reader/termodinamica-motore.webp',
+            alt: 'Motore in prospettiva e schema della superficie di controllo. Entrano aria e combustibile, escono i gas di scarico e l’albero trasferisce energia meccanica verso l’esterno.',
+            width: 1800,
+            height: 732
+          },
+          steps: [
+            {
+              html: `
+                <p>Consideriamo come <strong>volume di controllo</strong> la regione che racchiude un motore a combustione interna. Attraverso la superficie di controllo entrano aria e combustibile ed escono i gas di scarico. L’albero trasferisce energia meccanica all’esterno.</p>
+                <p>La figura mostra il motore in prospettiva e il corrispondente schema funzionale. In entrambe le rappresentazioni, il tratteggio indica la <strong>superficie di controllo</strong>. Le frecce indicano il verso dei flussi di materia. Nello schema, la freccia curva indica la rotazione dell’albero.</p>
+              `
             }
           ]
         }
